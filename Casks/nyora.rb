@@ -1,9 +1,9 @@
 cask "nyora" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.1.35"
-  sha256 arm:   "9730ddba638e17d1f08eef3e04b8e284591281765c6ac1fc656c7b186cf2bbb5",
-         intel: "eebc86af3beabdfd700aad3019d8e841a10daceb81746446541ac529229160bd"
+  version "3.1.39"
+  sha256 arm:   "41c0256f48b8f5a21a1e3f1b2dc2c0a60f66477da11199344b4605d22efa4ca8",
+         intel: "477f28e4674909728308f46c5082a670e5590deea4e1f81438c583ea07283453"
 
   url "https://github.com/Nyora-Manga/nyora-mac/releases/download/v#{version}/Nyora-#{version}-mac-#{arch}.dmg",
       verified: "github.com/Nyora-Manga/nyora-mac/"
